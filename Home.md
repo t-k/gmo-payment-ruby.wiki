@@ -1,0 +1,1 @@
+Welcome to the gmo-payment-ruby wiki!
