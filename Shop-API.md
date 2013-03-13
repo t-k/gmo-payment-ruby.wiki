@@ -5,10 +5,12 @@ GMO Gemでは、API呼び出しにGMOから与えられたショップID、シ�
 Shop APIは、GMO::Payment::ShopAPIクラスで扱うことができます。
 初期化の際には、GMOから指定されたショップID、ショップパス、APIのホスト名を引数で渡す必要があります。
 
-`gmo = GMO::Payment::ShopAPI.new \
+`
+gmo = GMO::Payment::ShopAPI.new \
   :shop_id => "foo",
   :shop_pass => "bar",
-  :host => "mul-pay.com"`
+  :host => "mul-pay.com"
+`
 
 
 ## 2.1.2.1.取引登録(EntryTran)
