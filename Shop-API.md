@@ -74,6 +74,8 @@ result = gmo.search_trade \
 ## 13.1.2.1.取引状態参照(SearchTradeMulti)
 
 指定したオーダーIDの取引情報を取得します。
-`result = gmo.search_trade_multi \
+```ruby
+result = gmo.search_trade_multi \
   :order_id => "order_id",
-  :pay_type => "0"`
+  :pay_type => "0"
+```
