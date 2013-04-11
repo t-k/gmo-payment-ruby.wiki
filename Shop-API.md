@@ -35,7 +35,7 @@ result = gmo.exec_tran \
   :pay_times => 1,
   :card_no => "4111111111111111",
   :expire => "1405", #format must be YYMM
-  :client_field1 => "client_field1"
+  :client_field_1 => "client_field1"
 ```
 
 
