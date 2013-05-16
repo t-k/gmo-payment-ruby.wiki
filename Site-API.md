@@ -97,7 +97,7 @@ result = gmo.search_card \
 お客様が選択したカード登録連番のカード情報を取得します。
 カード情報が本人認証サービスに対応していない場合は、カード会社との通信を行い決済を実行します。その際の出力パラメータは「2.10.2.3決済実行」の出力パラメータと同じになります。
 ```ruby
-result = gmo.search_card \
+result = gmo.exec_tran \
   :access_id => "access_id",
   :access_pass => "access_pass",
   :order_id => "100",
