@@ -4,7 +4,11 @@ GMO API結果のエラーは、以下の例のようにGMO::Payment::APIErrorに
 
 ```ruby
 begin
-  result = shop_api.save_member(member_id: uid)
+　shop_api = GMO::Payment::SiteAPI.new \
+    site_id:   "site_id",
+    site_pass: "site_pass",
+    host:      "site_host"
+  result = shop_api.save_member(member_id: "member_id")
 rescue GMO::Payment::APIError => e
    puts e.response_body
    # => ErrCode=hoge&ErrInfo=hoge
