@@ -4,7 +4,7 @@ GMO API結果のエラーは、以下の例のようにGMO::Payment::APIErrorに
 
 ```ruby
 begin
-　shop_api = GMO::Payment::SiteAPI.new \
+  shop_api = GMO::Payment::SiteAPI.new \
     site_id:   "site_id",
     site_pass: "site_pass",
     host:      "site_host"
