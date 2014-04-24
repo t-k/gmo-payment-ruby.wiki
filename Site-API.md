@@ -77,7 +77,6 @@ result = gmo.save_card \
 ```ruby
 result = gmo.delete_card \
   :member_id => 100,
-  :card_no => "4111111111111111",
   :card_seq => "1000"
 ```
 
