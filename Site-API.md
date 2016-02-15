@@ -1,4 +1,4 @@
-# Shop API
+# Site API
 API呼び出しにGMOから与えられたサイトID、サイトパスが必要になるAPIをSite APIと定義しています。
 主にカードや会員に関する操作を担っているAPI群となります。
 
