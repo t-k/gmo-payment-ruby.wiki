@@ -13,16 +13,6 @@ gmo = GMO::Payment::SiteAPI.new \
 ```
 
 
-## 2.1.2.1.取引登録(EntryTran)
-以降の決済取引で必要となる取引 ID と取引パスワードの発行を行い、取引を開始します。
-
-```ruby
-result = gmo.entry_tran \
-  :order_id => 100,
-  :job_cd => "AUTH",
-  :amount => 100
-```
-
 ## 2.3.2.1.会員登録(SaveMember)
 指定されたサイトに会員を登録します。
 
