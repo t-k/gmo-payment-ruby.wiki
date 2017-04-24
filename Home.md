@@ -7,6 +7,8 @@ Welcome to the gmo-payment-ruby wiki!
   
   サイトID、サイトパスが必要なAPIを扱うGMO::Payment::SiteAPIについて
 * [ShopAndSite API](https://github.com/t-k/gmo-payment-ruby/wiki/ShopAndSite-API)
+
+* [Account API](https://github.com/t-k/gmo-payment-ruby/wiki/Account-API)
   
   ショップID、ショップパス、サイトID、サイトパスが必要なAPIを扱うGMO::Payment::ShopAndSiteAPIについて
 * [Error handling](https://github.com/t-k/gmo-payment-ruby/wiki/Error-handling)
