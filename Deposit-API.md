@@ -11,54 +11,102 @@ gmo = GMO::Payment::DepositAPI.new \
   host: 'test-remittance.gmopg.jp'
 ```
 
-## AccountRegistration
+## Create account
 
 ```ruby
-result = gmo.register_account \
-  method: 1,
+result = gmo.create_account \
   bank_id: 'bank12345',
   bank_code: '0001',
   branch_code: '813',
-  account_type: 1,
+  account_type: :normal,
   account_name: 'An Yutzy',
   account_number: '0012345'
 ```
 
-Set `method` to 2 for updating the account and 3 for deleting the account.
+`account_type` accepts values `:normal`, `:current` and `:savings`.
 
-`account_type` accepts values 1 (normal), 2 (current) and 3 (savings).
-
-Other options that can be passed to `register_account` are:
+Other options that can be passed to `create_account` are:
 - `free` A field for storing any metadata with the account
 - `branch_code_jp` Branch code in Japanese
 - `account_number_jp` Account number in Japanese
 
-## AccountSearch
+## Update account
+
+```ruby
+result = gmo.update_account \
+  bank_id: 'bank12345',
+  bank_code: '0001',
+  branch_code: '813',
+  account_type: :normal,
+  account_name: 'An Yutzy',
+  account_number: '0012345'
+```
+
+All the options from `create_account` can also be passed to `update_account`.
+
+## Delete account
+
+```ruby
+result = gmo.delete_account(bank_id: 'bank12345')
+```
+
+## Retrieve account
 
 ```ruby
 result = gmo.search_account(bank_id: 'bank12345')
 ```
 
-## DepositRegistration
+## Create deposit
 
 ```ruby
-result = gmo.register_deposit \
-  method: 1,
+result = gmo.create_deposit \
   bank_id: 'bank12345',
   deposit_id: 'dep00001',
   amount: '1000'
 ```
 
-Set `method` to 2 for cancelling the deposit.
+## Cancel deposit
 
-## DepositSearch
+```ruby
+result = gmo.cancel_deposit \
+  bank_id: 'bank12345',
+  deposit_id: 'dep00001'
+```
+
+## Retrieve deposit
 
 ```ruby
 result = gmo.search_deposit(deposit_id: 'dep00001')
 ```
 
-## BalanceSearch
+## Retrieve balance
 
 ```ruby
 result = gmo.search_balance
+```
+
+## Create mail deposit
+
+```ruby
+result = gmo.create_mail_deposit \
+  deposit_id: 'dep00001',
+  deposit_email: 'anyutzy@demo.com',
+  amount: 1000,
+  deposit_account_name: 'An Yutzy',
+  expire: 5,
+  deposit_shop_email: 'anyutzy@demo.com'
+```
+
+`expire` represents the number of days in advance to allow registration, from 1 to 30.
+
+## Cancel mail deposit
+
+```ruby
+result = gmo.cancel_mail_deposit(deposit_id: 'dep00001')
+```
+
+## Retrieve mail deposit
+
+```ruby
+result = gmo.search_mail_deposit(deposit_id: 'dep00001')
 ```
