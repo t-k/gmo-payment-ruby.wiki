@@ -1,11 +1,11 @@
-# Deposit API
+# Remittance API
 
 This feature is available on a [PR](https://github.com/t-k/gmo-payment-ruby/pull/20).
 
 GMO gem can be used to setup payment accounts and registering deposits for those accounts.
 
 ```ruby
-gmo = GMO::Payment::DepositAPI.new \
+gmo = GMO::Payment::RemittanceAPI.new \
   shop_id: 'foo',
   shop_pass: 'bar',
   host: 'test-remittance.gmopg.jp'
