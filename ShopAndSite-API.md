@@ -21,3 +21,25 @@ result = gmo.trade_card \
   :order_id => "order_id",
   :member_id => "member_id"
 ```
+
+## TradedBrandtoken
+
+```ruby
+gmo.trade_brandtoken \
+  :order_id => "order_id",
+  :member_id => "member_id"
+=> {"TokenSeq"=>"0", "CardNoToken"=>"*************111", "Forward"=>"2a99663"}
+```
+
+## ExecTranBrandtoken
+
+```ruby
+gmo.exec_tran_brandtoken \
+  :order_id => "order_id",
+  :access_id => "access_id",
+  :access_pass => "access_pass",
+  :token_type => :apple_pay,
+  :token => "base64_encoded_payment_data",
+  :member_id => "member_id"
+=> {"Status"=>"CAPTURE", "OrderID"=>"order_id", "Forward"=>"2a99663", "Approve"=>"5487394", "TranID"=>"1707281634111111111111771216", "TranDate"=>"20170728163453", "ClientField1"=>"", "ClientField2"=>"", "ClientField3"=>""}
+```
