@@ -80,6 +80,24 @@ result = gmo.search_card \
   :card_seq => "1000"
 ```
 
+## SearchBrandtoken
+
+```ruby
+gmo.search_brandtoken \
+  :member_id => "member_id",
+  :seq_mode => 0
+=> {"TokenSeq"=>"0", "DefaultFlag"=>"0", "CardName"=>"", "CardNoToken"=>"*************111", "Expire"=>"2212", "HolderName"=>"", "DeleteFlag"=>"0"}
+```
+
+## DeleteBrandtoken
+
+```ruby
+gmo.delete_brandtoken \
+  :member_id => "member_id",
+  :seq_mode => 0,
+  :token_seq => 0
+=> {"TokenSeq"=>"0"}
+```
 
 ## 2.11.2.3. 決済実行(ExecTran)
 お客様が選択したカード登録連番のカード情報を取得します。
