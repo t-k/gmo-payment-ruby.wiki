@@ -34,6 +34,16 @@ gmo.entry_tran_brandtoken \
 => {"AccessID"=>"139f8ec33a07c55f406937c52ce4473d", "AccessPass"=>"2689b204d2c17192fa35f9269fa7e744"}
 ```
 
+## 2.2.2.1. 【コンビニ払い】支払停止(CvsCancel)
+コンビニ決済センターとの通信を行い取引の支払停止処理を行います。
+
+```ruby
+result = gmo.cvs_cancel \
+  :order_id => order_id,
+  :access_id => access_id,
+  :access_pass => access_pass
+```
+
 ## 2.2.2.2.決済実行(ExecTran)
 カード番号と有効期限の情報を使用して、カード会社と通信を行い決済を実施し、結果を返します。
 
